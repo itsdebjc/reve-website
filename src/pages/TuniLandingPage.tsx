@@ -732,19 +732,16 @@ const TuniLandingPage = () => {
         </div>
       </section>
 
-      {/* FINAL CTA */}
-      <section style={{ background: `linear-gradient(150deg, ${TUNI_COLORS.coral} 0%, ${TUNI_COLORS.pink} 100%)`, padding: "90px 26px", textAlign: "center" }}>
-        <div style={{ maxWidth: "760px", margin: "0 auto" }}>
-          <span style={{ display: "inline-flex", alignItems: "center", gap: "7px", background: "rgba(255,255,255,0.2)", color: "#fff", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "8px 16px", borderRadius: "999px", backdropFilter: "blur(4px)" }}>
-            <HeartGradient size={14} color="#fff" />
-            Tune in
-          </span>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(38px, 5.5vw, 66px)", lineHeight: 1, letterSpacing: "-0.03em", color: "#fff", margin: "24px 0 0" }}>Ready to stop guessing?</h2>
-          <div style={{ fontFamily: "'Caveat', cursive", fontWeight: 700, fontSize: "clamp(34px, 4.5vw, 52px)", lineHeight: 1, color: "#FFE3D0", marginTop: "8px" }}>Tune in to what works.</div>
-          <p className="bff-nowrap-desktop" style={{ fontSize: "17px", lineHeight: 1.6, color: "rgba(255,255,255,0.9)", margin: "20px auto 0" }}>Start Tuni today, or join a live demo first if you'd like to see how it works.</p>
-          <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "30px" }}>
-            <Link to="/bff-coach/join" style={{ textDecoration: "none", display: "inline-block", fontSize: "17px", fontWeight: 700, color: TUNI_COLORS.pink, background: "#fff", padding: "17px 36px", borderRadius: "999px", boxShadow: "0 16px 36px rgba(42,33,28,0.22)" }}><StrikePrice was="$15" size={14} />Start Tuni for $8.99 →</Link>
-            <button onClick={handleBookDemo} style={{ textDecoration: "none", display: "inline-block", fontSize: "17px", fontWeight: 700, color: "#fff", background: "transparent", padding: "16px 34px", borderRadius: "999px", border: "1.5px solid rgba(255,255,255,0.6)", cursor: "pointer" }}>Book a Live Demo</button>
+      {/* FINAL CTA — compact strip */}
+      <section style={{ background: `linear-gradient(135deg, ${TUNI_COLORS.coral} 0%, ${TUNI_COLORS.pink} 100%)`, padding: "30px 26px" }}>
+        <div style={{ maxWidth: "980px", margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "18px", flexWrap: "wrap" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+            <HeartGradient size={18} color="#fff" />
+            <span style={{ fontSize: "17px", fontWeight: 700, color: "#fff" }}>Ready to stop guessing? <span style={{ fontWeight: 400, color: "rgba(255,255,255,0.85)" }}>Tune in to what works.</span></span>
+          </div>
+          <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
+            <Link to="/bff-coach/join" style={{ textDecoration: "none", fontSize: "14.5px", fontWeight: 700, color: TUNI_COLORS.pink, background: "#fff", padding: "11px 22px", borderRadius: "999px", whiteSpace: "nowrap" }}><StrikePrice was="$15" size={12} />Start Tuni for $8.99 →</Link>
+            <button onClick={handleBookDemo} style={{ fontSize: "14.5px", fontWeight: 700, color: "#fff", background: "transparent", padding: "10px 20px", borderRadius: "999px", border: "1.5px solid rgba(255,255,255,0.6)", cursor: "pointer", whiteSpace: "nowrap" }}>Book a Live Demo</button>
           </div>
         </div>
       </section>
