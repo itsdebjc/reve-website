@@ -732,20 +732,6 @@ const TuniLandingPage = () => {
         </div>
       </section>
 
-      {/* FINAL CTA — compact strip */}
-      <section style={{ background: `linear-gradient(135deg, ${TUNI_COLORS.coral} 0%, ${TUNI_COLORS.pink} 100%)`, padding: "30px 26px" }}>
-        <div style={{ maxWidth: "980px", margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "18px", flexWrap: "wrap" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-            <HeartGradient size={18} color="#fff" />
-            <span style={{ fontSize: "17px", fontWeight: 700, color: "#fff" }}>Ready to stop guessing? <span style={{ fontWeight: 400, color: "rgba(255,255,255,0.85)" }}>Tune in to what works.</span></span>
-          </div>
-          <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
-            <Link to="/bff-coach/join" style={{ textDecoration: "none", fontSize: "14.5px", fontWeight: 700, color: TUNI_COLORS.pink, background: "#fff", padding: "11px 22px", borderRadius: "999px", whiteSpace: "nowrap" }}><StrikePrice was="$15" size={12} />Start Tuni for $8.99 →</Link>
-            <button onClick={handleBookDemo} style={{ fontSize: "14.5px", fontWeight: 700, color: "#fff", background: "transparent", padding: "10px 20px", borderRadius: "999px", border: "1.5px solid rgba(255,255,255,0.6)", cursor: "pointer", whiteSpace: "nowrap" }}>Book a Live Demo</button>
-          </div>
-        </div>
-      </section>
-
       {/* MISSION STATEMENT */}
       <section style={{ background: TUNI_COLORS.cream, padding: "100px 26px", textAlign: "center" }}>
         <div style={{ maxWidth: "860px", margin: "0 auto" }}>
@@ -757,6 +743,11 @@ const TuniLandingPage = () => {
             Our goal is to help <span style={{ color: TUNI_COLORS.pink, fontWeight: 700 }}>1,000 women</span> feel that way.
           </p>
           <div style={{ fontFamily: "'Caveat', cursive", fontWeight: 700, fontSize: "clamp(26px, 3vw, 34px)", color: TUNI_COLORS["body-text"], marginTop: "30px" }}>Deb xox</div>
+
+          <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "40px" }}>
+            <Link to="/bff-coach/join" style={{ textDecoration: "none", display: "inline-block", fontSize: "17px", fontWeight: 700, color: "#fff", background: `linear-gradient(135deg, ${TUNI_COLORS.coral}, ${TUNI_COLORS.pink})`, padding: "17px 36px", borderRadius: "999px", boxShadow: "0 14px 30px rgba(240,80,140,0.30)" }}><StrikePrice was="$15" size={14} color="rgba(255,255,255,0.75)" />Start Tuni for $8.99 →</Link>
+            <button onClick={handleBookDemo} style={{ fontSize: "17px", fontWeight: 700, color: TUNI_COLORS.ink, background: "transparent", padding: "16px 34px", borderRadius: "999px", border: `1.5px solid rgba(42,33,28,0.22)`, cursor: "pointer" }}>Book a Live Demo</button>
+          </div>
         </div>
       </section>
 
