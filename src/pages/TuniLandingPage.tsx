@@ -695,15 +695,6 @@ const TuniLandingPage = () => {
         <p style={{ fontSize: "13px", lineHeight: 1.5, color: TUNI_COLORS["muted-gray"], textAlign: "center", maxWidth: "980px", margin: "20px auto 0" }}>Tuni is for general wellness and education only. It is not medical advice, diagnosis or treatment.</p>
       </section>
 
-      {/* LANDSCAPE STATEMENT */}
-      <section style={{ position: "relative", minHeight: "620px", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
-        <img src={heroCherryBlossom} alt="Debbie Collins laughing among cherry blossoms" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 25%" }} />
-        <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(42,33,28,0.28), rgba(42,33,28,0.6))" }} />
-        <div style={{ position: "relative", zIndex: 1, textAlign: "center", padding: "80px 26px", maxWidth: "980px" }}>
-          <h2 className="bff-nowrap-desktop" style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(24px, 4.4vw, 50px)", lineHeight: 1.08, letterSpacing: "-0.02em", color: TUNI_COLORS.cream, margin: "0", textShadow: "0 2px 20px rgba(42,33,28,0.4)" }}>You don't have to figure this out <span style={{ color: "#FFC8A0" }}>alone.</span></h2>
-        </div>
-      </section>
-
       {/* FAQ */}
       <section style={{ background: TUNI_COLORS["cream-alt"], padding: "84px 26px" }}>
         <div style={{ maxWidth: "780px", margin: "0 auto" }}>
@@ -732,21 +723,21 @@ const TuniLandingPage = () => {
         </div>
       </section>
 
-      {/* MISSION STATEMENT */}
-      <section style={{ background: TUNI_COLORS.cream, padding: "100px 26px", textAlign: "center" }}>
-        <div style={{ maxWidth: "860px", margin: "0 auto" }}>
-          <span style={{ display: "inline-flex", alignItems: "center", gap: "7px", background: "#fff", border: `1px solid rgba(42, 33, 28, 0.08)`, color: TUNI_COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>Our mission</span>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(34px, 5.5vw, 64px)", lineHeight: 1.08, letterSpacing: "-0.03em", color: TUNI_COLORS.ink, margin: "26px 0 0" }}>
-            We believe every woman deserves to understand her changing body and feel confident caring for it.
-          </h2>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: TUNI_COLORS["body-text"], margin: "22px 0 0" }}>
-            Our goal is to help <span style={{ color: TUNI_COLORS.pink, fontWeight: 700 }}>1,000 women</span> feel that way.
+      {/* OUR MISSION — merged with the photo statement */}
+      <section style={{ position: "relative", minHeight: "680px", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
+        <img src={heroCherryBlossom} alt="Debbie Collins laughing among cherry blossoms" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 25%" }} />
+        <div style={{ position: "absolute", inset: "0", background: "linear-gradient(180deg, rgba(42,33,28,0.32), rgba(42,33,28,0.7))" }} />
+        <div style={{ position: "relative", zIndex: 1, textAlign: "center", padding: "90px 26px", maxWidth: "820px" }}>
+          <span style={{ display: "inline-flex", alignItems: "center", gap: "7px", background: "rgba(255,255,255,0.14)", border: "1px solid rgba(255,255,255,0.3)", color: "#fff", fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px", backdropFilter: "blur(4px)" }}>Our mission</span>
+          <h2 className="bff-nowrap-desktop" style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(28px, 4.6vw, 54px)", lineHeight: 1.1, letterSpacing: "-0.02em", color: "#fff", margin: "22px 0 0", textShadow: "0 2px 20px rgba(42,33,28,0.4)" }}>You don't have to figure this out <span style={{ color: "#FFC8A0" }}>alone.</span></h2>
+          <p style={{ fontSize: "19px", lineHeight: 1.6, color: "rgba(255,247,241,0.92)", margin: "20px 0 0" }}>
+            Our mission is to help <span style={{ color: "#FFC8A0", fontWeight: 700 }}>1,000 women</span> feel good in their bodies again.
           </p>
-          <div style={{ fontFamily: "'Caveat', cursive", fontWeight: 700, fontSize: "clamp(26px, 3vw, 34px)", color: TUNI_COLORS["body-text"], marginTop: "30px" }}>Deb xox</div>
+          <div style={{ fontFamily: "'Caveat', cursive", fontWeight: 700, fontSize: "clamp(26px, 3vw, 34px)", color: "#FFE3D0", marginTop: "24px" }}>Deb xox</div>
 
-          <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "40px" }}>
-            <Link to="/bff-coach/join" style={{ textDecoration: "none", display: "inline-block", fontSize: "17px", fontWeight: 700, color: "#fff", background: `linear-gradient(135deg, ${TUNI_COLORS.coral}, ${TUNI_COLORS.pink})`, padding: "17px 36px", borderRadius: "999px", boxShadow: "0 14px 30px rgba(240,80,140,0.30)" }}><StrikePrice was="$15" size={14} color="rgba(255,255,255,0.75)" />Start Tuni for $8.99 →</Link>
-            <button onClick={handleBookDemo} style={{ fontSize: "17px", fontWeight: 700, color: TUNI_COLORS.ink, background: "transparent", padding: "16px 34px", borderRadius: "999px", border: `1.5px solid rgba(42,33,28,0.22)`, cursor: "pointer" }}>Book a Live Demo</button>
+          <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "34px" }}>
+            <Link to="/bff-coach/join" style={{ textDecoration: "none", display: "inline-block", fontSize: "17px", fontWeight: 700, color: TUNI_COLORS.pink, background: "#fff", padding: "17px 36px", borderRadius: "999px", boxShadow: "0 16px 36px rgba(42,33,28,0.22)" }}><StrikePrice was="$15" size={14} />Start Tuni for $8.99 →</Link>
+            <button onClick={handleBookDemo} style={{ fontSize: "17px", fontWeight: 700, color: "#fff", background: "transparent", padding: "16px 34px", borderRadius: "999px", border: "1.5px solid rgba(255,255,255,0.6)", cursor: "pointer" }}>Book a Live Demo</button>
           </div>
         </div>
       </section>
