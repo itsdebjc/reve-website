@@ -2,8 +2,6 @@ import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { setCanonical } from "@/lib/seo";
 import renpho50plus from "@/assets/scales/renpho-50plus.jpg";
-import loftillaFull from "@/assets/scales/loftilla-full.jpg";
-import wyzeScaleX from "@/assets/scales/wyze-scale-x.jpg";
 
 const COLORS = {
   cream: "#FFF7F1",
@@ -49,49 +47,29 @@ type ScaleEntry = {
 const RECOMMENDED: ScaleEntry[] = [
   {
     name: "RENPHO MorphoScan",
-    tier: "Recommended",
+    tier: "My recommendation",
     badge: "★ Deb's pick",
-    why: "The deepest option. Over 50 body metrics with dual frequency, eight electrode precision. Best if you want to see body fat, muscle and trunk fat trends over time, not just weight.",
+    why: "Tracks body fat, muscle and visceral fat, plus changes across your trunk, arms and legs. It costs more, but I prefer the extra detail because it gives you and Tuni more to learn from.",
     url: "https://renpho.ca/products/morphoscan-smart-body-scale?variant=46302391533734",
     linkLabel: "View on RENPHO.ca →",
     image: renpho50plus,
-  },
-  {
-    name: "Loftilla Smart Scale",
-    tier: "Recommended",
-    badge: "★ Great option",
-    why: "Eight electrode scales with full body composition metrics, similar depth to RENPHO. Loftilla's site has their current models.",
-    url: "https://loftilla.com/loftilla-scales/",
-    linkLabel: "View on Loftilla's site →",
-    image: loftillaFull,
   },
 ];
 
 const BUDGET: ScaleEntry[] = [
   {
     name: "RENPHO Elis 2X",
-    tier: "Simple option",
-    why: "An easier way to start. Large screen, straightforward reading. Good for weight and the basics if you are not ready to spend more.",
+    tier: "A more affordable option",
+    why: "Covers the essential measurements you need to use Tuni. A good choice if you want to keep the cost down.",
     url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
     linkLabel: "View on RENPHO.ca →",
-  },
-];
-
-const OTHER: ScaleEntry[] = [
-  {
-    name: "Wyze Scale BodyScan",
-    tier: "Also compatible",
-    why: "Eight electrode BIA scale with segmental muscle and fat analysis across arms, legs and torso. Works with Tuni.",
-    url: "https://www.wyze.com/en-ca/products/wyze-scale-bodyscan",
-    linkLabel: "View on Wyze's site →",
-    image: wyzeScaleX,
   },
 ];
 
 const TuniScalesPage = () => {
   useEffect(() => {
     document.title = "Scale Guide | Tuni";
-    const desc = "Do you need a scale for Tuni? Here is what works, whether you want the most detail or the simplest option.";
+    const desc = "Tuni works without a scale, but here are the two RENPHO scales I recommend if you want to track body fat and muscle over time.";
     let meta = document.querySelector('meta[name="description"]');
     if (!meta) {
       meta = document.createElement("meta");
@@ -122,10 +100,9 @@ const TuniScalesPage = () => {
 
       <section style={{ padding: "64px 26px 40px" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>Optional, not required</span>
-          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>Do you need a scale for Tuni?</h1>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>No. Tuni works from what you tell it. A scale just adds one more layer, body fat, muscle and water trends you can watch move week to week.</p>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "12px 0 0" }}>If you want one, here is what works with Tuni, sorted by how much detail you want and what you are willing to spend.</p>
+          <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>A scale is optional</span>
+          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>The scales I recommend</h1>
+          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>Tuni works without one. If you want to track your body fat and muscle estimates, here are the two I recommend.</p>
         </div>
       </section>
 
@@ -143,14 +120,6 @@ const TuniScalesPage = () => {
           <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>These track fat, muscle and more across your whole body.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             {RECOMMENDED.map((s) => (
-              <ScaleCard key={s.name} s={s} />
-            ))}
-          </div>
-
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 4px" }}>Already own one of these?</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>This one works with Tuni too.</p>
-          <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-            {OTHER.map((s) => (
               <ScaleCard key={s.name} s={s} />
             ))}
           </div>
