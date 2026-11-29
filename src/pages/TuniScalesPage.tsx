@@ -104,14 +104,14 @@ const TuniScalesPage = () => {
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
           <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>A body composition scale is optional</span>
           <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>The body composition scales I recommend</h1>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>Tuni works without one. If you want to track your body fat and muscle estimates, here are the two I recommend.</p>
+          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>Tuni works without one. But a body composition scale shows you what's changing beyond the number on the scale, body fat, muscle and more, so you and Tuni have more to work with week to week. Here are the two I recommend.</p>
         </div>
       </section>
 
       <section style={{ padding: "0 26px 80px" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "0 0 4px" }}>Keep it simple</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Fewer features and an easier price, good for weight and the basics.</p>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "0 0 4px" }}>The basics</h2>
+          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Fewer features and an easier price, but still covers what you need for weight tracking.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             {BUDGET.map((s) => (
               <ScaleCard key={s.name} s={s} />
