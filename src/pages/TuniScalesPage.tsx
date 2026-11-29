@@ -38,6 +38,8 @@ const TuniWordmark = ({ size = 23 }: { size?: number }) => (
 type ScaleEntry = {
   name: string;
   tier: string;
+  headline: string;
+  subtext: string;
   why: string;
   url?: string;
   linkLabel?: string;
@@ -50,6 +52,8 @@ const RECOMMENDED: ScaleEntry[] = [
     name: "RENPHO MorphoScan",
     tier: "★ Tuni's pick",
     highlight: true,
+    headline: "Arms, legs and trunk, not just overall",
+    subtext: "Tracks fat, muscle and more for each part of your body, not just one overall number.",
     why: "Tracks body fat, muscle and visceral fat, plus changes across your trunk, arms and legs. It costs more, but I prefer the extra detail because it gives you and Tuni more to learn from.",
     url: "https://renpho.ca/products/morphoscan-smart-body-scale?variant=46302391533734",
     linkLabel: "View on RENPHO.ca →",
@@ -61,6 +65,8 @@ const BUDGET: ScaleEntry[] = [
   {
     name: "RENPHO Elis 2X",
     tier: "More affordable",
+    headline: "Weight and overall body fat",
+    subtext: "Fewer features and an easier price. You get your weight and overall body fat, not a segment by segment breakdown.",
     why: "Covers the essential measurements you need to use Tuni. A good choice if you want to keep the cost down.",
     url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
     linkLabel: "View on RENPHO.ca →",
@@ -110,17 +116,10 @@ const TuniScalesPage = () => {
 
       <section style={{ padding: "0 26px 80px" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "0 0 4px" }}>Weight and overall body fat</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Fewer features and an easier price. You get your weight and overall body fat, not a segment by segment breakdown.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             {BUDGET.map((s) => (
               <ScaleCard key={s.name} s={s} />
             ))}
-          </div>
-
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 4px" }}>Arms, legs and trunk, not just overall</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Tracks fat, muscle and more for each part of your body, not just one overall number.</p>
-          <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             {RECOMMENDED.map((s) => (
               <ScaleCard key={s.name} s={s} />
             ))}
@@ -138,30 +137,34 @@ const TuniScalesPage = () => {
 };
 
 const ScaleCard = ({ s }: { s: ScaleEntry }) => (
-  <div style={{ background: "#fff", borderRadius: "20px", padding: "28px 30px", boxShadow: "0 8px 20px rgba(42,33,28,0.06)", display: "flex", alignItems: "center", gap: "24px", flexWrap: "wrap" }}>
-    {s.image && (
-      <div style={{ flexShrink: 0 }}>
-        <img src={s.image} alt={s.name} style={{ width: "140px", height: "140px", objectFit: "contain", background: COLORS["cream-alt"], borderRadius: "16px", padding: "10px" }} />
+  <div style={{ background: "#fff", borderRadius: "20px", padding: "28px 30px", boxShadow: "0 8px 20px rgba(42,33,28,0.06)" }}>
+    <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "20px", margin: 0 }}>{s.headline}</h2>
+    <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "4px 0 0" }}>{s.subtext}</p>
+    <div style={{ display: "flex", alignItems: "center", gap: "24px", flexWrap: "wrap", marginTop: "22px", paddingTop: "22px", borderTop: "1px solid rgba(42,33,28,0.08)" }}>
+      {s.image && (
+        <div style={{ flexShrink: 0 }}>
+          <img src={s.image} alt={s.name} style={{ width: "140px", height: "140px", objectFit: "contain", background: COLORS["cream-alt"], borderRadius: "16px", padding: "10px" }} />
+        </div>
+      )}
+      <div style={{ flex: "1 1 280px" }}>
+        <span
+          style={
+            s.highlight
+              ? { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: "#fff", background: `linear-gradient(135deg, ${COLORS.coral}, ${COLORS.pink})`, padding: "7px 16px", borderRadius: "999px" }
+              : { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: COLORS.pink, background: COLORS["cream-pink"], border: `1.5px solid ${COLORS.pink}`, padding: "7px 16px", borderRadius: "999px" }
+          }
+        >
+          {s.tier}
+        </span>
+        <div style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "10px 0 8px" }}>{s.name}</div>
+        <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0, maxWidth: "440px" }}>{s.why}</p>
       </div>
-    )}
-    <div style={{ flex: "1 1 280px" }}>
-      <span
-        style={
-          s.highlight
-            ? { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: "#fff", background: `linear-gradient(135deg, ${COLORS.coral}, ${COLORS.pink})`, padding: "7px 16px", borderRadius: "999px" }
-            : { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: COLORS.pink, background: COLORS["cream-pink"], border: `1.5px solid ${COLORS.pink}`, padding: "7px 16px", borderRadius: "999px" }
-        }
-      >
-        {s.tier}
-      </span>
-      <div style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "10px 0 8px" }}>{s.name}</div>
-      <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0, maxWidth: "440px" }}>{s.why}</p>
+      {s.url ? (
+        <a href={s.url} target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, fontSize: "15px", fontWeight: 700, color: "#fff", background: `linear-gradient(135deg, ${COLORS.coral}, ${COLORS.pink})`, padding: "13px 24px", borderRadius: "999px", textDecoration: "none" }}>{s.linkLabel ?? "View product →"}</a>
+      ) : (
+        <span style={{ flexShrink: 0, fontSize: "13px", fontWeight: 700, color: COLORS["muted-gray"], border: "1.5px dashed rgba(42,33,28,0.2)", padding: "12px 20px", borderRadius: "999px" }}>Link needed</span>
+      )}
     </div>
-    {s.url ? (
-      <a href={s.url} target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, fontSize: "15px", fontWeight: 700, color: "#fff", background: `linear-gradient(135deg, ${COLORS.coral}, ${COLORS.pink})`, padding: "13px 24px", borderRadius: "999px", textDecoration: "none" }}>{s.linkLabel ?? "View product →"}</a>
-    ) : (
-      <span style={{ flexShrink: 0, fontSize: "13px", fontWeight: 700, color: COLORS["muted-gray"], border: "1.5px dashed rgba(42,33,28,0.2)", padding: "12px 20px", borderRadius: "999px" }}>Link needed</span>
-    )}
   </div>
 );
 
