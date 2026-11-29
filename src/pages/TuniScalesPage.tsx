@@ -51,7 +51,7 @@ const RECOMMENDED: ScaleEntry[] = [
     name: "RENPHO MorphoScan",
     tier: "Recommended",
     badge: "★ Deb's pick",
-    why: "The deepest option: 50+ body metrics with dual-frequency, 8-electrode precision. Best if you want to see body fat, muscle and trunk fat trends over time, not just weight.",
+    why: "The deepest option. Over 50 body metrics with dual frequency, eight electrode precision. Best if you want to see body fat, muscle and trunk fat trends over time, not just weight.",
     url: "https://renpho.ca/products/morphoscan-smart-body-scale?variant=46302391533734",
     linkLabel: "View on RENPHO.ca →",
     image: renpho50plus,
@@ -60,7 +60,7 @@ const RECOMMENDED: ScaleEntry[] = [
     name: "Loftilla Smart Scale",
     tier: "Recommended",
     badge: "★ Great option",
-    why: "8-electrode scales with full body composition metrics, similar depth to RENPHO. Loftilla's site has their current models.",
+    why: "Eight electrode scales with full body composition metrics, similar depth to RENPHO. Loftilla's site has their current models.",
     url: "https://loftilla.com/loftilla-scales/",
     linkLabel: "View on Loftilla's site →",
     image: loftillaFull,
@@ -71,7 +71,7 @@ const BUDGET: ScaleEntry[] = [
   {
     name: "RENPHO Elis 2X",
     tier: "Budget pick",
-    why: "An easier way to start: large screen, straightforward reading. Good for weight and the basics if you are not ready to spend more.",
+    why: "An easier way to start. Large screen, straightforward reading. Good for weight and the basics if you are not ready to spend more.",
     url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
     linkLabel: "View on RENPHO.ca →",
   },
@@ -81,7 +81,7 @@ const OTHER: ScaleEntry[] = [
   {
     name: "Wyze Scale BodyScan",
     tier: "Also compatible",
-    why: "8-electrode BIA scale with segmental muscle and fat analysis across arms, legs and torso. Works with Tuni.",
+    why: "Eight electrode BIA scale with segmental muscle and fat analysis across arms, legs and torso. Works with Tuni.",
     url: "https://www.wyze.com/en-ca/products/wyze-scale-bodyscan",
     linkLabel: "View on Wyze's site →",
     image: wyzeScaleX,
@@ -91,7 +91,7 @@ const OTHER: ScaleEntry[] = [
 const TuniScalesPage = () => {
   useEffect(() => {
     document.title = "Scale Guide | Tuni";
-    const desc = "Which body composition scale works with Tuni, and which one is right for you.";
+    const desc = "Do you need a scale for Tuni? Here is what works, whether you want the most detail or the simplest option.";
     let meta = document.querySelector('meta[name="description"]');
     if (!meta) {
       meta = document.createElement("meta");
@@ -122,32 +122,33 @@ const TuniScalesPage = () => {
 
       <section style={{ padding: "64px 26px 40px" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>Optional, but helpful</span>
-          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>Which scale should you get?</h1>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>Tuni works without one. A weekly body composition scan just adds another layer, tracking changes in body fat and muscle alongside your habits.</p>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "12px 0 0" }}>Here are the scales Tuni can read from, grouped by whether you want the most detail or the lowest price.</p>
+          <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>Optional, not required</span>
+          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>Do you need a scale for Tuni?</h1>
+          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>No. Tuni works from what you tell it. A scale just adds one more layer, body fat, muscle and water trends you can watch move week to week.</p>
+          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "12px 0 0" }}>If you want one, here is what works with Tuni, sorted by how much detail you want and what you are willing to spend.</p>
         </div>
       </section>
 
       <section style={{ padding: "0 26px 80px" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "0 0 4px" }}>Recommended</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>These are full-feature scales that track all areas of your body.</p>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "0 0 4px" }}>The most detail</h2>
+          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>These track fat, muscle and more across your whole body.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             {RECOMMENDED.map((s) => (
               <ScaleCard key={s.name} s={s} />
             ))}
           </div>
 
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 4px" }}>Budget picks</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Lighter features, easier on price.</p>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 4px" }}>Keep it simple</h2>
+          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Fewer features and an easier price, good for weight and the basics.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             {BUDGET.map((s) => (
               <ScaleCard key={s.name} s={s} />
             ))}
           </div>
 
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 18px" }}>Also compatible</h2>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 4px" }}>Already own one of these?</h2>
+          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>This one works with Tuni too.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
             {OTHER.map((s) => (
               <ScaleCard key={s.name} s={s} />
@@ -155,10 +156,10 @@ const TuniScalesPage = () => {
           </div>
 
           <div style={{ background: "#fff", borderRadius: "20px", padding: "26px 30px", marginTop: "32px", textAlign: "center" }}>
-            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0 }}>Have a body composition scale that is not on this list?</p>
-            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: "4px 0 0" }}>Email <a href="mailto:hi@itstuni.com" style={{ color: COLORS.coral, textDecoration: "underline" }}>hi@itstuni.com</a> and Deb will check compatibility for you.</p>
+            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0 }}>Have a scale that is not on this list?</p>
+            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: "4px 0 0" }}>Email <a href="mailto:hi@itstuni.com" style={{ color: COLORS.coral, textDecoration: "underline" }}>hi@itstuni.com</a> and Deb will check if it works with Tuni.</p>
           </div>
-          <p style={{ fontSize: "13px", color: COLORS["muted-gray"], marginTop: "4px" }}>Prices and current models change often, so we link straight to each brand's own site rather than list prices here.</p>
+          <p style={{ fontSize: "13px", color: COLORS["muted-gray"], marginTop: "4px" }}>Prices and models change often, so we link straight to each brand's own site instead of listing prices here.</p>
         </div>
       </section>
     </main>
