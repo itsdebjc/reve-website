@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { setCanonical } from "@/lib/seo";
 import renpho50plus from "@/assets/scales/renpho-50plus.jpg";
+import renphoElis from "@/assets/scales/renpho-elis1.jpg";
 
 const COLORS = {
   cream: "#FFF7F1",
@@ -41,14 +42,14 @@ type ScaleEntry = {
   url?: string;
   linkLabel?: string;
   image?: string;
-  badge?: string;
+  highlight?: boolean;
 };
 
 const RECOMMENDED: ScaleEntry[] = [
   {
     name: "RENPHO MorphoScan",
-    tier: "My recommendation",
-    badge: "★ Deb's pick",
+    tier: "★ Tuni's pick",
+    highlight: true,
     why: "Tracks body fat, muscle and visceral fat, plus changes across your trunk, arms and legs. It costs more, but I prefer the extra detail because it gives you and Tuni more to learn from.",
     url: "https://renpho.ca/products/morphoscan-smart-body-scale?variant=46302391533734",
     linkLabel: "View on RENPHO.ca →",
@@ -59,10 +60,11 @@ const RECOMMENDED: ScaleEntry[] = [
 const BUDGET: ScaleEntry[] = [
   {
     name: "RENPHO Elis 2X",
-    tier: "A more affordable option",
+    tier: "More affordable",
     why: "Covers the essential measurements you need to use Tuni. A good choice if you want to keep the cost down.",
     url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
     linkLabel: "View on RENPHO.ca →",
+    image: renphoElis,
   },
 ];
 
@@ -138,16 +140,21 @@ const TuniScalesPage = () => {
 const ScaleCard = ({ s }: { s: ScaleEntry }) => (
   <div style={{ background: "#fff", borderRadius: "20px", padding: "28px 30px", boxShadow: "0 8px 20px rgba(42,33,28,0.06)", display: "flex", alignItems: "center", gap: "24px", flexWrap: "wrap" }}>
     {s.image && (
-      <div style={{ flexShrink: 0, textAlign: "center" }}>
-        <img src={s.image} alt={s.name} style={{ width: "88px", height: "88px", objectFit: "contain", background: COLORS["cream-alt"], borderRadius: "14px", padding: "8px" }} />
-        {s.badge && (
-          <div style={{ marginTop: "6px", fontSize: "11px", fontWeight: 700, color: COLORS.coral }}>{s.badge}</div>
-        )}
+      <div style={{ flexShrink: 0 }}>
+        <img src={s.image} alt={s.name} style={{ width: "140px", height: "140px", objectFit: "contain", background: COLORS["cream-alt"], borderRadius: "16px", padding: "10px" }} />
       </div>
     )}
     <div style={{ flex: "1 1 280px" }}>
-      <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: COLORS.pink }}>{s.tier}</span>
-      <div style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "6px 0 8px" }}>{s.name}</div>
+      <span
+        style={
+          s.highlight
+            ? { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: "#fff", background: `linear-gradient(135deg, ${COLORS.coral}, ${COLORS.pink})`, padding: "7px 16px", borderRadius: "999px" }
+            : { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: COLORS.pink, background: COLORS["cream-pink"], border: `1.5px solid ${COLORS.pink}`, padding: "7px 16px", borderRadius: "999px" }
+        }
+      >
+        {s.tier}
+      </span>
+      <div style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "10px 0 8px" }}>{s.name}</div>
       <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0, maxWidth: "440px" }}>{s.why}</p>
     </div>
     {s.url ? (
