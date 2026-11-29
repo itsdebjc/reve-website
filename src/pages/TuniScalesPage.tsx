@@ -6,9 +6,8 @@ import renphoElis from "@/assets/scales/renpho-elis1.jpg";
 
 const COLORS = {
   cream: "#FFF7F1",
-  "cream-alt": "#FFFCFA",
-  "cream-pink": "#FCEEF2",
   ink: "#2A211C",
+  inkHover: "#55473F",
   coral: "#FF6A4D",
   pink: "#F0508C",
   amber: "#FFA13E",
@@ -37,40 +36,41 @@ const TuniWordmark = ({ size = 23 }: { size?: number }) => (
 
 type ScaleEntry = {
   name: string;
-  tier: string;
   headline: string;
-  subtext: string;
   why: string;
-  url?: string;
-  linkLabel?: string;
-  image?: string;
-  highlight?: boolean;
+  url: string;
+  linkLabel: string;
+  image: string;
+  priceBadge: string;
+  pick?: boolean;
+  theme: {
+    background: string;
+    border: string;
+    badgeBg: string;
+  };
 };
 
-const RECOMMENDED: ScaleEntry[] = [
-  {
-    name: "RENPHO MorphoScan",
-    tier: "★ Tuni's pick",
-    highlight: true,
-    headline: "Broken down by body part, not just overall",
-    subtext: "Reads 50+ metrics including body fat and muscle for your trunk, arms and legs separately, not one number for your whole body.",
-    why: "Tracks body fat, muscle and visceral fat, plus changes across your trunk, arms and legs separately. It costs more, but I prefer the extra detail because it gives you and Tuni more to learn from.",
-    url: "https://renpho.ca/products/morphoscan-smart-body-scale?variant=46302391533734",
-    linkLabel: "View on RENPHO.ca →",
-    image: renpho50plus,
-  },
-];
-
-const BUDGET: ScaleEntry[] = [
+const SCALES: ScaleEntry[] = [
   {
     name: "RENPHO Elis 2X",
-    tier: "More affordable",
-    headline: "One reading for your whole body",
-    subtext: "Reads 13 metrics including weight, body fat and muscle, all as one whole body number rather than split out by arm or leg.",
-    why: "Reads weight, body fat, muscle and more as one whole body number. A good choice if you don't need the segment by segment breakdown and want to keep the cost down.",
+    headline: "Whole body",
+    why: "Reads weight, body fat, muscle and more as one whole body number, with 13 measures in the free RENPHO Health app, including body water and bone mass. A good choice if you don't need the body part breakdown and want to keep the cost down.",
     url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
     linkLabel: "View on RENPHO.ca →",
     image: renphoElis,
+    priceBadge: "Costs less",
+    theme: { background: "#FFF0DE", border: "#FFA13E", badgeBg: "#FFA13E" },
+  },
+  {
+    name: "RENPHO MorphoScan",
+    headline: "Body part by body part",
+    why: "Tracks body fat, muscle and visceral fat, with separate readings for your trunk, arms and legs. You get 50+ measures on the scale and in the free RENPHO MorphoScan app, including body water and bone mass. It costs more, but I prefer the extra detail.",
+    url: "https://renpho.ca/products/morphoscan-smart-body-scale?variant=46302391533734",
+    linkLabel: "View on RENPHO.ca →",
+    image: renpho50plus,
+    priceBadge: "Costs more",
+    pick: true,
+    theme: { background: "#FCE4EC", border: "#F58AB0", badgeBg: "#F58AB0" },
   },
 ];
 
@@ -89,83 +89,63 @@ const TuniScalesPage = () => {
   }, []);
 
   return (
-    <main style={{ background: COLORS.cream, color: COLORS.ink, fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ background: COLORS.cream, color: COLORS.ink, fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
       `}</style>
 
-      <header style={{ position: "sticky", top: 0, zIndex: 50, background: COLORS.cream, borderBottom: "1px solid rgba(42,33,28,0.07)" }}>
-        <div style={{ maxWidth: "900px", margin: "0 auto", padding: "16px 26px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-            <Link to="/bff-coach" style={{ display: "flex", alignItems: "center", gap: "10px", textDecoration: "none" }}>
-              <TuniWordmark size={22} />
-            </Link>
-            <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.13em", textTransform: "uppercase", color: COLORS["muted-gray"] }}>Scale Guide</span>
-          </div>
-          <Link to="/bff-coach" style={{ fontSize: "13px", fontWeight: 700, color: COLORS.coral, textDecoration: "none" }}>← Back to Tuni</Link>
+      <header style={{ maxWidth: "760px", margin: "0 auto", padding: "18px 20px", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "12px" }}>
+        <div style={{ display: "flex", alignItems: "baseline", gap: "10px" }}>
+          <TuniWordmark size={22} />
+          <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.14em", color: COLORS["body-text"] }}>SCALE GUIDE</span>
         </div>
+        <Link to="/bff-coach" style={{ display: "flex", alignItems: "center", minHeight: "44px", fontSize: "14px", fontWeight: 700, color: COLORS.ink, textDecoration: "none" }}>← Back to Tuni</Link>
       </header>
 
-      <section style={{ padding: "64px 26px 40px" }}>
-        <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>A body composition scale is optional</span>
-          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>The body composition scales I recommend</h1>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>Tuni works without one. But a body composition scale shows you what's changing beyond the number on the scale, body fat, muscle and more, so you and Tuni have more to work with week to week. Here are the two I recommend.</p>
-        </div>
-      </section>
+      <main style={{ maxWidth: "760px", margin: "0 auto", padding: "24px 20px 64px", display: "flex", flexDirection: "column", gap: "24px" }}>
+        <section style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
+          <h1 style={{ margin: 0, fontSize: "13px", fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>A scale is optional</h1>
+          <p style={{ margin: 0, fontSize: "22px", lineHeight: 1.5, fontWeight: 500 }}><strong>Tuni works without one.</strong> If you add a body composition scale, you see more than your weight. It estimates body fat, muscle and more.</p>
+        </section>
 
-      <section style={{ padding: "0 26px 80px" }}>
-        <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-            {BUDGET.map((s) => (
-              <ScaleCard key={s.name} s={s} />
-            ))}
-            {RECOMMENDED.map((s) => (
-              <ScaleCard key={s.name} s={s} />
-            ))}
-          </div>
+        <p style={{ margin: 0, fontSize: "17px", lineHeight: 1.6, color: COLORS.inkHover }}>If you'd like one, I recommend these two. The main difference is how much detail you get.</p>
 
-          <div style={{ background: "#fff", borderRadius: "20px", padding: "26px 30px", marginTop: "32px", textAlign: "center" }}>
-            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0 }}>Have a body composition scale that is not on this list?</p>
-            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: "4px 0 0" }}>Email <a href="mailto:hi@itstuni.com" style={{ color: COLORS.coral, textDecoration: "underline" }}>hi@itstuni.com</a> and Deb will check if it works with Tuni.</p>
+        {SCALES.map((s) => (
+          <div key={s.name} style={{ background: s.theme.background, border: `2px solid ${s.theme.border}`, borderRadius: "20px", padding: "22px 20px", display: "flex", flexDirection: "column", gap: "16px" }}>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
+              <span style={{ background: s.theme.badgeBg, color: COLORS.ink, borderRadius: "9999px", padding: "6px 16px", fontSize: "13px", fontWeight: 800 }}>{s.priceBadge}</span>
+              {s.pick && (
+                <span style={{ border: `1px solid ${COLORS.ink}`, background: "#fff", borderRadius: "9999px", padding: "5px 14px", fontSize: "13px", fontWeight: 700 }}>My pick</span>
+              )}
+            </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "20px", alignItems: "center" }}>
+              <img src={s.image} alt={s.name} style={{ flex: "0 1 220px", width: "220px", maxWidth: "100%", height: "200px", objectFit: "contain", background: "#fff", borderRadius: "16px" }} />
+              <div style={{ flex: "1 1 260px", display: "flex", flexDirection: "column", gap: "8px" }}>
+                <div style={{ fontSize: "14px", fontWeight: 700 }}>{s.name}</div>
+                <h2 style={{ margin: 0, fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, letterSpacing: "-0.02em", fontSize: "28px", lineHeight: 1.15 }}>{s.headline}</h2>
+                <p style={{ margin: 0, fontSize: "16px", lineHeight: 1.6 }}>{s.why}</p>
+              </div>
+            </div>
+            <a
+              href={s.url}
+              rel="noopener"
+              target="_blank"
+              aria-label={`View ${s.name} on RENPHO.ca`}
+              style={{ alignSelf: "flex-start", display: "flex", alignItems: "center", minHeight: "48px", boxSizing: "border-box", padding: "10px 24px", borderRadius: "9999px", background: COLORS.ink, color: "#fff", fontSize: "15px", fontWeight: 700, textDecoration: "none" }}
+            >
+              {s.linkLabel}
+            </a>
           </div>
-          <p style={{ fontSize: "13px", color: COLORS["muted-gray"], marginTop: "4px" }}>Prices and models change often, so we link straight to each brand's own site instead of listing prices here.</p>
+        ))}
+
+        <div style={{ background: "#fff", borderRadius: "20px", padding: "24px 20px", textAlign: "center", fontSize: "15px", lineHeight: 1.8 }}>
+          Already have a different body composition scale?<br />
+          Email <a href="mailto:hi@itstuni.com" style={{ color: COLORS.ink }}>hi@itstuni.com</a> and Deb will check if it works with Tuni.
         </div>
-      </section>
-    </main>
+        <p style={{ margin: 0, fontSize: "13px", lineHeight: 1.6, color: COLORS["body-text"] }}>Prices change often. Check Amazon to compare prices as well.</p>
+      </main>
+    </div>
   );
 };
-
-const ScaleCard = ({ s }: { s: ScaleEntry }) => (
-  <div style={{ background: "#fff", borderRadius: "20px", padding: "28px 30px", boxShadow: "0 8px 20px rgba(42,33,28,0.06)" }}>
-    <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "20px", margin: 0 }}>{s.headline}</h2>
-    <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "4px 0 0" }}>{s.subtext}</p>
-    <div style={{ display: "flex", alignItems: "center", gap: "24px", flexWrap: "wrap", marginTop: "22px", paddingTop: "22px", borderTop: "1px solid rgba(42,33,28,0.08)" }}>
-      {s.image && (
-        <div style={{ flexShrink: 0 }}>
-          <img src={s.image} alt={s.name} style={{ width: "140px", height: "140px", objectFit: "contain", background: COLORS["cream-alt"], borderRadius: "16px", padding: "10px" }} />
-        </div>
-      )}
-      <div style={{ flex: "1 1 280px" }}>
-        <span
-          style={
-            s.highlight
-              ? { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: "#fff", background: `linear-gradient(135deg, ${COLORS.coral}, ${COLORS.pink})`, padding: "7px 16px", borderRadius: "999px" }
-              : { display: "inline-block", fontSize: "13px", fontWeight: 800, letterSpacing: "0.04em", color: COLORS.pink, background: COLORS["cream-pink"], border: `1.5px solid ${COLORS.pink}`, padding: "7px 16px", borderRadius: "999px" }
-          }
-        >
-          {s.tier}
-        </span>
-        <div style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "10px 0 8px" }}>{s.name}</div>
-        <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0, maxWidth: "440px" }}>{s.why}</p>
-      </div>
-      {s.url ? (
-        <a href={s.url} target="_blank" rel="noopener noreferrer" style={{ flexShrink: 0, fontSize: "15px", fontWeight: 700, color: "#fff", background: `linear-gradient(135deg, ${COLORS.coral}, ${COLORS.pink})`, padding: "13px 24px", borderRadius: "999px", textDecoration: "none" }}>{s.linkLabel ?? "View product →"}</a>
-      ) : (
-        <span style={{ flexShrink: 0, fontSize: "13px", fontWeight: 700, color: COLORS["muted-gray"], border: "1.5px dashed rgba(42,33,28,0.2)", padding: "12px 20px", borderRadius: "999px" }}>Link needed</span>
-      )}
-    </div>
-  </div>
-);
 
 export default TuniScalesPage;
