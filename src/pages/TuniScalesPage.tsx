@@ -70,7 +70,7 @@ const RECOMMENDED: ScaleEntry[] = [
 const BUDGET: ScaleEntry[] = [
   {
     name: "RENPHO Elis 2X",
-    tier: "Budget pick",
+    tier: "Simple option",
     why: "An easier way to start. Large screen, straightforward reading. Good for weight and the basics if you are not ready to spend more.",
     url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
     linkLabel: "View on RENPHO.ca →",
@@ -131,18 +131,18 @@ const TuniScalesPage = () => {
 
       <section style={{ padding: "0 26px 80px" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "0 0 4px" }}>The most detail</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>These track fat, muscle and more across your whole body.</p>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "0 0 4px" }}>Keep it simple</h2>
+          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Fewer features and an easier price, good for weight and the basics.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-            {RECOMMENDED.map((s) => (
+            {BUDGET.map((s) => (
               <ScaleCard key={s.name} s={s} />
             ))}
           </div>
 
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 4px" }}>Keep it simple</h2>
-          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>Fewer features and an easier price, good for weight and the basics.</p>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "22px", margin: "40px 0 4px" }}>The most detail</h2>
+          <p style={{ fontSize: "14px", color: COLORS["muted-gray"], margin: "0 0 18px" }}>These track fat, muscle and more across your whole body.</p>
           <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-            {BUDGET.map((s) => (
+            {RECOMMENDED.map((s) => (
               <ScaleCard key={s.name} s={s} />
             ))}
           </div>
