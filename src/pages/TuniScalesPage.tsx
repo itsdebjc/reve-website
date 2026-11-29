@@ -71,7 +71,7 @@ const BUDGET: ScaleEntry[] = [
 const TuniScalesPage = () => {
   useEffect(() => {
     document.title = "Scale Guide | Tuni";
-    const desc = "Tuni works without a scale, but here are the two RENPHO scales I recommend if you want to track body fat and muscle over time.";
+    const desc = "Tuni works without a scale, but here are the two RENPHO body composition scales I recommend if you want to track body fat and muscle over time.";
     let meta = document.querySelector('meta[name="description"]');
     if (!meta) {
       meta = document.createElement("meta");
@@ -102,8 +102,8 @@ const TuniScalesPage = () => {
 
       <section style={{ padding: "64px 26px 40px" }}>
         <div style={{ maxWidth: "720px", margin: "0 auto" }}>
-          <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>A scale is optional</span>
-          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>The scales I recommend</h1>
+          <span style={{ display: "inline-flex", alignItems: "center", background: "#fff", border: "1px solid rgba(42,33,28,0.08)", color: COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>A body composition scale is optional</span>
+          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 56px)", lineHeight: 1.05, letterSpacing: "-0.03em", margin: "18px 0 0" }}>The body composition scales I recommend</h1>
           <p style={{ fontSize: "18px", lineHeight: 1.6, color: COLORS["body-text"], margin: "18px 0 0" }}>Tuni works without one. If you want to track your body fat and muscle estimates, here are the two I recommend.</p>
         </div>
       </section>
@@ -127,7 +127,7 @@ const TuniScalesPage = () => {
           </div>
 
           <div style={{ background: "#fff", borderRadius: "20px", padding: "26px 30px", marginTop: "32px", textAlign: "center" }}>
-            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0 }}>Have a scale that is not on this list?</p>
+            <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: 0 }}>Have a body composition scale that is not on this list?</p>
             <p style={{ fontSize: "15px", lineHeight: 1.5, color: COLORS["body-text"], margin: "4px 0 0" }}>Email <a href="mailto:hi@itstuni.com" style={{ color: COLORS.coral, textDecoration: "underline" }}>hi@itstuni.com</a> and Deb will check if it works with Tuni.</p>
           </div>
           <p style={{ fontSize: "13px", color: COLORS["muted-gray"], marginTop: "4px" }}>Prices and models change often, so we link straight to each brand's own site instead of listing prices here.</p>
