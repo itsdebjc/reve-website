@@ -52,16 +52,6 @@ type ScaleEntry = {
 
 const SCALES: ScaleEntry[] = [
   {
-    name: "RENPHO Elis 2X",
-    headline: "Whole body",
-    why: "Reads weight, body fat, muscle and more as one whole body number, with 13 measures in the free RENPHO Health app, including body water and bone mass. A good choice if you don't need the body part breakdown and want to keep the cost down.",
-    url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
-    linkLabel: "View on RENPHO.ca →",
-    image: renphoElis,
-    priceBadge: "Costs less",
-    theme: { background: "#FFF0DE", border: "#FFA13E", badgeBg: "#FFA13E" },
-  },
-  {
     name: "RENPHO MorphoScan",
     headline: "Body part by body part",
     why: "Tracks body fat, muscle and visceral fat, with separate readings for your trunk, arms and legs. You get 50+ measures on the scale and in the free RENPHO MorphoScan app, including body water and bone mass. It costs more, but I prefer the extra detail.",
@@ -71,6 +61,16 @@ const SCALES: ScaleEntry[] = [
     priceBadge: "Costs more",
     pick: true,
     theme: { background: "#FCE4EC", border: "#F58AB0", badgeBg: "#F58AB0" },
+  },
+  {
+    name: "RENPHO Elis 2X",
+    headline: "Whole body",
+    why: "Reads weight, body fat, muscle and more as one whole body number, with 13 measures in the free RENPHO Health app, including body water and bone mass. A good choice if the MorphoScan's price doesn't work for you right now and you want to keep the cost down.",
+    url: "https://renpho.ca/products/elis-2x-smart-body-scale?variant=45990859767974",
+    linkLabel: "View on RENPHO.ca →",
+    image: renphoElis,
+    priceBadge: "Costs less",
+    theme: { background: "#FFF0DE", border: "#FFA13E", badgeBg: "#FFA13E" },
   },
 ];
 
@@ -108,7 +108,7 @@ const TuniScalesPage = () => {
           <p style={{ margin: 0, fontSize: "22px", lineHeight: 1.5, fontWeight: 500 }}><strong>Tuni works without one.</strong> If you add a body composition scale, you see more than your weight. It estimates body fat, muscle and more.</p>
         </section>
 
-        <p style={{ margin: 0, fontSize: "17px", lineHeight: 1.6, color: COLORS.inkHover }}>If you'd like one, I recommend these two. The main difference is how much detail you get.</p>
+        <p style={{ margin: 0, fontSize: "17px", lineHeight: 1.6, color: COLORS.inkHover }}>If you'd like one, here's my honest take: the MorphoScan gives you a lot more to work with, so that's what I'd start with if the price works for you. The Elis 2X below is still a solid choice if you'd rather start simpler.</p>
 
         <p style={{ margin: 0, fontSize: "14px", fontWeight: 700, lineHeight: 1.5, color: COLORS.ink }}>Prices change often, so check RENPHO's site and Amazon to compare before you buy.</p>
 
