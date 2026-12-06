@@ -43,10 +43,12 @@ type ScaleEntry = {
   image: string;
   priceBadge: string;
   pick?: boolean;
+  precedingLabel?: string;
   theme: {
     background: string;
     border: string;
     badgeBg: string;
+    badgeColor: string;
   };
 };
 
@@ -60,7 +62,7 @@ const SCALES: ScaleEntry[] = [
     image: renpho50plus,
     priceBadge: "Costs more",
     pick: true,
-    theme: { background: "#FCE4EC", border: "#F58AB0", badgeBg: "#F58AB0" },
+    theme: { background: "#FCE4EC", border: "#F58AB0", badgeBg: "#F58AB0", badgeColor: COLORS.ink },
   },
   {
     name: "RENPHO Elis 2X",
@@ -70,7 +72,8 @@ const SCALES: ScaleEntry[] = [
     linkLabel: "View on RENPHO.ca →",
     image: renphoElis,
     priceBadge: "Costs less",
-    theme: { background: "#FFF0DE", border: "#FFA13E", badgeBg: "#FFA13E" },
+    precedingLabel: "Want to spend less?",
+    theme: { background: "#fff", border: "rgba(42,33,28,0.12)", badgeBg: "#F4EFEA", badgeColor: COLORS["body-text"] },
   },
 ];
 
@@ -113,13 +116,17 @@ const TuniScalesPage = () => {
         <p style={{ margin: 0, fontSize: "14px", fontWeight: 700, lineHeight: 1.5, color: COLORS.ink }}>Prices change often, so check RENPHO's site and Amazon to compare before you buy.</p>
 
         {SCALES.map((s) => (
-          <div key={s.name} style={{ background: s.theme.background, border: `2px solid ${s.theme.border}`, borderRadius: "20px", padding: "22px 20px", display: "flex", flexDirection: "column", gap: "16px" }}>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
-              <span style={{ background: s.theme.badgeBg, color: COLORS.ink, borderRadius: "9999px", padding: "6px 16px", fontSize: "13px", fontWeight: 800 }}>{s.priceBadge}</span>
-              {s.pick && (
-                <span style={{ border: `1px solid ${COLORS.ink}`, background: "#fff", borderRadius: "9999px", padding: "5px 14px", fontSize: "13px", fontWeight: 700 }}>My pick</span>
-              )}
-            </div>
+          <div key={s.name} style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+            {s.precedingLabel && (
+              <p style={{ margin: 0, fontSize: "14px", fontWeight: 700, color: COLORS["body-text"] }}>{s.precedingLabel}</p>
+            )}
+            <div style={{ background: s.theme.background, border: `${s.pick ? 2 : 1}px solid ${s.theme.border}`, borderRadius: "20px", padding: "22px 20px", display: "flex", flexDirection: "column", gap: "16px" }}>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
+                <span style={{ background: s.theme.badgeBg, color: s.theme.badgeColor, borderRadius: "9999px", padding: "6px 16px", fontSize: "13px", fontWeight: 800 }}>{s.priceBadge}</span>
+                {s.pick && (
+                  <span style={{ border: `1px solid ${COLORS.ink}`, background: "#fff", borderRadius: "9999px", padding: "5px 14px", fontSize: "13px", fontWeight: 700 }}>My pick</span>
+                )}
+              </div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "20px", alignItems: "center" }}>
               <img src={s.image} alt={s.name} style={{ flex: "0 1 220px", width: "220px", maxWidth: "100%", height: "200px", objectFit: "contain", background: "#fff", borderRadius: "16px" }} />
               <div style={{ flex: "1 1 260px", display: "flex", flexDirection: "column", gap: "8px" }}>
@@ -137,6 +144,7 @@ const TuniScalesPage = () => {
             >
               {s.linkLabel}
             </a>
+            </div>
           </div>
         ))}
 
