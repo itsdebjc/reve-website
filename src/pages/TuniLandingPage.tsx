@@ -147,7 +147,7 @@ const TuniLandingPage = () => {
     setCanonical("/bff-coach");
   }, []);
 
-  const [form, setForm] = useState({ name: "", email: "", submitted: false });
+  const [form, setForm] = useState({ name: "", lastName: "", email: "", submitted: false });
   const [feedbackExample, setFeedbackExample] = useState<"dinner" | "restaurant" | "snack">("dinner");
 
   const handleBookDemo = () => {
@@ -167,7 +167,7 @@ const TuniLandingPage = () => {
               profile: {
                 data: {
                   type: "profile",
-                  attributes: { email: form.email, first_name: form.name },
+                  attributes: { email: form.email, first_name: form.name, last_name: form.lastName },
                 },
               },
             },
@@ -648,7 +648,10 @@ const TuniLandingPage = () => {
                 </div>
 
                 <form onSubmit={handleFormSubmit} style={{ display: "flex", flexDirection: "column", gap: "14px", marginTop: "20px" }}>
-                  <input type="text" placeholder="First name" value={form.name} onChange={(e) => setForm((p) => ({ ...p, name: e.target.value }))} style={{ fontSize: "15px", color: TUNI_COLORS.ink, padding: "15px 18px", border: `1.5px solid #ece2da`, borderRadius: "14px", outline: "none", background: TUNI_COLORS["cream-alt"], fontFamily: "'Plus Jakarta Sans', sans-serif" }} required />
+                  <div className="bff-grid-2col" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px" }}>
+                    <input type="text" placeholder="First name" value={form.name} onChange={(e) => setForm((p) => ({ ...p, name: e.target.value }))} style={{ fontSize: "15px", color: TUNI_COLORS.ink, padding: "15px 18px", border: `1.5px solid #ece2da`, borderRadius: "14px", outline: "none", background: TUNI_COLORS["cream-alt"], fontFamily: "'Plus Jakarta Sans', sans-serif" }} required />
+                    <input type="text" placeholder="Last name" value={form.lastName} onChange={(e) => setForm((p) => ({ ...p, lastName: e.target.value }))} style={{ fontSize: "15px", color: TUNI_COLORS.ink, padding: "15px 18px", border: `1.5px solid #ece2da`, borderRadius: "14px", outline: "none", background: TUNI_COLORS["cream-alt"], fontFamily: "'Plus Jakarta Sans', sans-serif" }} required />
+                  </div>
                   <input type="email" placeholder="Email address" value={form.email} onChange={(e) => setForm((p) => ({ ...p, email: e.target.value }))} style={{ fontSize: "15px", color: TUNI_COLORS.ink, padding: "15px 18px", border: `1.5px solid #ece2da`, borderRadius: "14px", outline: "none", background: TUNI_COLORS["cream-alt"], fontFamily: "'Plus Jakarta Sans', sans-serif" }} required />
                   {/* TODO(dev): this is where the direct-start flow should branch from the workshop-scheduling flow once both exist */}
                   <button type="submit" style={{ fontSize: "16px", fontWeight: 700, color: "#fff", background: `linear-gradient(135deg, ${TUNI_COLORS.coral}, ${TUNI_COLORS.pink})`, border: "none", padding: "16px", borderRadius: "999px", cursor: "pointer", boxShadow: "0 14px 30px rgba(240,80,140,0.30)", fontFamily: "'Plus Jakarta Sans', sans-serif" }}>Start Tuni for $8.99</button>
