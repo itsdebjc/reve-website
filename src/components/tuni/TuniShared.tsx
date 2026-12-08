@@ -110,5 +110,5 @@ export const StrikePrice = ({ was, size = 14, color = TUNI_COLORS["muted-gray"] 
 );
 
 export const useBookDemo = () => () => {
-  window.open("https://calendly.com/deb-xjsk/tuniworkshop?month=2026-11", "_blank", "noopener,noreferrer");
+  window.open("https://calendly.com/deb-xjsk/meet-tuni-demo-q-a?month=2026-11", "_blank", "noopener,noreferrer");
 };

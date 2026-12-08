@@ -151,7 +151,7 @@ const TuniLandingPage = () => {
   const [feedbackExample, setFeedbackExample] = useState<"dinner" | "restaurant" | "snack">("dinner");
 
   const handleBookDemo = () => {
-    window.open("https://calendly.com/deb-xjsk/tuniworkshop?month=2026-11", "_blank", "noopener,noreferrer");
+    window.open("https://calendly.com/deb-xjsk/meet-tuni-demo-q-a?month=2026-11", "_blank", "noopener,noreferrer");
   };
 
   const handleFormSubmit = async (e: React.FormEvent) => {
