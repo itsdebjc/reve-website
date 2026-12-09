@@ -709,6 +709,19 @@ const TuniLandingPage = () => {
             {[
               { q: "What is Tuni?", a: "Tuni is an AI body coach for women in midlife. Talk, type or snap what you eat, and Tuni gives you feedback based on what you share. I'm Deb, the founder, and I lead the live demo." },
               { q: "How does the Tuni subscription work?", a: "Tuni is a monthly subscription. It includes the app and an optional live demo with me. You can cancel anytime." },
+              {
+                q: "Do I need a body composition scale to use Tuni?",
+                a: (
+                  <>
+                    <p style={{ margin: 0 }}>No, but we highly recommend one. Your body composition gives you more information than your weight alone.</p>
+                    <p style={{ margin: "10px 0 0" }}>Simply upload a photo or PDF of your report and Tuni will review your results alongside your food logs.</p>
+                    <p style={{ margin: "10px 0 0" }}>
+                      Tuni is currently optimised for RENPHO reports and can also work with other compatible body composition reports. See my{" "}
+                      <a href="/bff-coach/scales" style={{ color: TUNI_COLORS.coral, textDecoration: "underline" }}>full scale guide</a> for which ones work with Tuni, from budget options to my personal pick.
+                    </p>
+                  </>
+                ),
+              },
               { q: "Is Tuni medical advice?", a: "No. Tuni is for general wellness and education. It does not diagnose or treat medical conditions." },
             ].map((item) => (
               <details key={item.q} style={{ background: "#fff", border: `1px solid rgba(42,33,28,0.07)`, borderRadius: "16px", padding: "4px 22px" }}>

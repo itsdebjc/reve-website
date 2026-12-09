@@ -11,12 +11,13 @@ const FAQ_ITEMS: { q: string; a: React.ReactNode }[] = [
   { q: "When do I get access to Tuni?", a: "I welcome women in small groups. After you join the waitlist, I'll email you with the next steps. As soon as your account is ready, you can start using Tuni and add it to your phone's Home Screen." },
   { q: "Do I have to attend the demo?", a: "No. You can start using Tuni as soon as your account is ready. The demo is included if you'd like me to show you how Tuni works, share why I built it and help you get started." },
   {
-    q: "Do I need a body composition scale?",
+    q: "Do I need a body composition scale to use Tuni?",
     a: (
       <>
-        <p style={{ margin: 0 }}>No. You can start using Tuni without one and get feedback on the food and movement you log.</p>
+        <p style={{ margin: 0 }}>No, but we highly recommend one. Your body composition gives you more information than your weight alone.</p>
+        <p style={{ margin: "10px 0 0" }}>Simply upload a photo or PDF of your report and Tuni will review your results alongside your food logs.</p>
         <p style={{ margin: "10px 0 0" }}>
-          A weekly scan adds another piece of the picture, showing your habits alongside changes in body fat and muscle over time. See my{" "}
+          Tuni is currently optimised for RENPHO reports and can also work with other compatible body composition reports. See my{" "}
           <a href="/bff-coach/scales" style={{ color: TUNI_COLORS.coral, textDecoration: "underline" }}>full scale guide</a> for which ones work with Tuni, from budget options to my personal pick.
         </p>
       </>
