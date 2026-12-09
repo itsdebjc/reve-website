@@ -423,7 +423,7 @@ const TuniLandingPage = () => {
               {[
                 { num: "01", line1: "Tell", line2: "Tuni your day, your way.", details: ["Talk, type, or snap your meals, snacks, and drinks. Tuni uses what you share to give you personalised feedback."], tag: "No calorie counting.", color: TUNI_COLORS.coral },
                 { num: "02", line1: "Ask", line2: "your AI coach, informed by your data.", details: ["Wondering what to order? Curious about a food choice? Ask Tuni a question or snap a menu or food label for guidance based on the information you've shared and your goals."], tag: "Help with everyday food choices.", color: TUNI_COLORS.pink },
-                { num: "03", line1: "Scan", line2: "to see beyond your weight.", details: ["Add a weekly body-composition scan to track estimated changes in body fat and muscle over time."], tag: "Follow your body-composition trends.", color: TUNI_COLORS.amber },
+                { num: "03", line1: "Scan", line2: "to understand your body composition.", details: ["Upload your body composition report and Tuni reviews your results alongside your eating habits, helping you spot patterns and understand your progress."], tag: "Your weight is just one number. Get the bigger picture.", color: TUNI_COLORS.amber },
               ].map((item, i) => (
                 <div key={item.line1}>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "10px" }}>
