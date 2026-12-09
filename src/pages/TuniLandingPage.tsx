@@ -223,9 +223,9 @@ const TuniLandingPage = () => {
           <span style={{ display: "inline-flex", alignItems: "center", gap: "7px", background: "#fff", border: `1px solid rgba(42, 33, 28, 0.08)`, color: TUNI_COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>Feedback for Women in Midlife</span>
           <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(38px, 6vw, 84px)", lineHeight: 0.98, letterSpacing: "-0.04em", margin: "20px 0 0", color: TUNI_COLORS.ink, maxWidth: "1100px" }}>
             You're doing all the right things.
-            <span style={{ fontFamily: "'Caveat', cursive", fontWeight: 700, color: TUNI_COLORS.pink, fontSize: "clamp(30px, 4.6vw, 58px)", display: "block", lineHeight: 1.1, marginTop: "8px" }}>So why isn't it working?</span>
+            <span style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontStyle: "italic", fontWeight: 800, color: TUNI_COLORS.pink, fontSize: "clamp(30px, 4.4vw, 56px)", display: "block", lineHeight: 1.1, marginTop: "10px" }}>So why isn't it working?</span>
           </h1>
-          <div style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(22px, 2.6vw, 30px)", color: TUNI_COLORS.coral, margin: "32px 0 0" }}>Let's find out why.</div>
+          <p style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 500, fontSize: "clamp(17px, 1.9vw, 20px)", color: TUNI_COLORS["body-text"], margin: "22px 0 0", maxWidth: "480px" }}>Tuni helps you find out why.</p>
 
           <div className="bff-hero-grid" style={{ display: "grid", gridTemplateColumns: "440px 1fr", gap: "80px", alignItems: "center", marginTop: "52px" }}>
             <div className="bff-hero-phone-wrap" style={{ position: "relative", width: "100%", maxWidth: "420px", aspectRatio: "420 / 560", justifySelf: "start" }}>
