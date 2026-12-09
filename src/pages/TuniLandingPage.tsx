@@ -225,7 +225,7 @@ const TuniLandingPage = () => {
             You're doing all the right things.
             <span style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontStyle: "italic", fontWeight: 800, color: TUNI_COLORS.pink, fontSize: "clamp(30px, 4.4vw, 56px)", display: "block", lineHeight: 1.1, marginTop: "10px" }}>So why isn't it working?</span>
           </h1>
-          <p style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontWeight: 500, fontSize: "clamp(17px, 1.9vw, 20px)", color: TUNI_COLORS["body-text"], margin: "22px 0 0", maxWidth: "480px" }}>Tuni helps you find out why.</p>
+          <p style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontStyle: "italic", fontWeight: 500, fontSize: "clamp(17px, 1.9vw, 20px)", color: TUNI_COLORS["body-text"], margin: "22px 0 0", maxWidth: "480px" }}>Let's find out why.</p>
 
           <div className="bff-hero-grid" style={{ display: "grid", gridTemplateColumns: "440px 1fr", gap: "80px", alignItems: "center", marginTop: "52px" }}>
             <div className="bff-hero-phone-wrap" style={{ position: "relative", width: "100%", maxWidth: "420px", aspectRatio: "420 / 560", justifySelf: "start" }}>
@@ -239,7 +239,7 @@ const TuniLandingPage = () => {
             </div>
 
             <div>
-              <p style={{ fontSize: "clamp(20px, 2.1vw, 26px)", lineHeight: 1.6, color: TUNI_COLORS["body-text"], maxWidth: "640px", margin: 0 }}>Your personal AI body coach. Log your meals by photo, voice or text, get feedback on your choices and discover patterns that help you understand your body.</p>
+              <p style={{ fontSize: "clamp(20px, 2.1vw, 26px)", lineHeight: 1.6, color: TUNI_COLORS["body-text"], maxWidth: "640px", margin: 0 }}>Meet Tuni, your personal AI body coach. Snap a photo, talk or type. Get personalised food guidance, discover things about your eating habits you never noticed before and get to know your body again.</p>
 
               <div className="bff-hero-stats" style={{ display: "flex", alignItems: "center", gap: "26px", marginTop: "28px", paddingTop: "28px", borderTop: "1px solid rgba(42,33,28,0.1)" }}>
                 <div>
@@ -501,8 +501,8 @@ const TuniLandingPage = () => {
       <section style={{ background: TUNI_COLORS["cream-alt"], padding: "84px 26px" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", textAlign: "center" }}>
           <span style={{ display: "inline-flex", alignItems: "center", background: "#FFF1EB", color: TUNI_COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>A different way to think about it</span>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(30px, 4.4vw, 48px)", lineHeight: 1.08, letterSpacing: "-0.02em", margin: "22px 0 0" }}>The goal is to find out <span style={{ color: TUNI_COLORS.pink }}>what works for your body.</span></h2>
-          <p style={{ fontSize: "18px", lineHeight: 1.6, color: TUNI_COLORS["body-text"], margin: "16px auto 0", maxWidth: "560px" }}>Tuni helps you notice your patterns, see how your body is responding and make small adjustments based on what you learn.</p>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(30px, 4.4vw, 48px)", lineHeight: 1.08, letterSpacing: "-0.02em", margin: "22px 0 0" }}>Get to know <span style={{ color: TUNI_COLORS.pink }}>your body again.</span></h2>
+          <p style={{ fontSize: "18px", lineHeight: 1.6, color: TUNI_COLORS["body-text"], margin: "16px auto 0", maxWidth: "560px" }}>Tuni brings your food choices, everyday habits and body composition together, helping you notice patterns and make more informed decisions about your health.</p>
 
           <div className="bff-grid-4col" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "16px", margin: "40px 0 0", textAlign: "left" }}>
             {[
