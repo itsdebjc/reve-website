@@ -6,7 +6,7 @@ import TuniFooter from "@/components/tuni/TuniFooter";
 import { TUNI_COLORS, TUNI_FONT_IMPORT, TUNI_CHROME_CSS, useBookDemo } from "@/components/tuni/TuniShared";
 
 const FAQ_ITEMS: { q: string; a: React.ReactNode }[] = [
-  { q: "What is Tuni?", a: "Tuni is an AI body coach for women in midlife. Talk, type or snap what you eat, and Tuni gives you feedback based on what you share. I'm Deb, the founder, and I lead the live demo." },
+  { q: "What is Tuni?", a: "Tuni is your personal AI body coach, designed for women in midlife. Get personalised feedback on your food choices, movement and everyday habits to better understand your changing body." },
   { q: "How does the Tuni subscription work?", a: "Tuni is a monthly subscription. It includes the app and an optional live demo with me. You can cancel anytime." },
   { q: "When do I get access to Tuni?", a: "As soon as you sign up, you get access to download Tuni. If you've joined a live demo, we'll also set it up together and walk through it in real time." },
   { q: "Do I have to attend the demo?", a: "No. You can start using Tuni as soon as your account is ready. The demo is included if you'd like me to show you how Tuni works, share why I built it and help you get started." },
@@ -26,7 +26,7 @@ const FAQ_ITEMS: { q: string; a: React.ReactNode }[] = [
   { q: "Is Tuni a diet or meal plan?", a: "No. Tuni helps you learn from what you already eat. It gives you feedback and helps you find choices that fit your life." },
   { q: "Do I have to count calories or log perfectly?", a: "No calorie counting. You can describe a meal in your own words or use a photo. An estimate is fine. Logging regularly gives Tuni more to work with." },
   { q: "Is Tuni medical advice?", a: "No. Tuni is for general wellness and education. It does not diagnose or treat medical conditions." },
-  { q: "Does Tuni help with menopause symptoms?", a: "Tuni is designed for women in midlife, with a focus on nutrition, everyday habits, movement and body composition. Tuni does not manage hormonal symptoms or provide advice on HRT or supplement routines." },
+  { q: "Does Tuni help with menopause symptoms?", a: "Tuni focuses on nutrition, everyday habits, movement and body composition. It does not manage hormonal symptoms or provide advice on HRT or supplement routines." },
 ];
 
 const TuniFaqPage = () => {
