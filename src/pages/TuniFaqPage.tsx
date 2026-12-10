@@ -26,6 +26,7 @@ const FAQ_ITEMS: { q: string; a: React.ReactNode }[] = [
   { q: "Is Tuni a diet or meal plan?", a: "No. Tuni helps you learn from what you already eat. It gives you feedback and helps you find choices that fit your life." },
   { q: "Do I have to count calories or log perfectly?", a: "No calorie counting. You can describe a meal in your own words or use a photo. An estimate is fine. Logging regularly gives Tuni more to work with." },
   { q: "Is Tuni medical advice?", a: "No. Tuni is for general wellness and education. It does not diagnose or treat medical conditions." },
+  { q: "Does Tuni help with menopause symptoms?", a: "Tuni is designed for women in midlife, with a focus on nutrition, everyday habits, movement and body composition. Tuni does not manage hormonal symptoms or provide advice on HRT or supplement routines." },
 ];
 
 const TuniFaqPage = () => {
