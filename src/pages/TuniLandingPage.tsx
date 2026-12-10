@@ -368,7 +368,7 @@ const TuniLandingPage = () => {
       <section style={{ background: TUNI_COLORS.ink, color: TUNI_COLORS.cream, padding: "84px 26px" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
           <span style={{ display: "inline-flex", alignItems: "center", background: "rgba(255,247,241,0.08)", color: TUNI_COLORS.amber, fontSize: "12px", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>Sound familiar?</span>
-          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 4.4vw, 50px)", lineHeight: 1.04, letterSpacing: "-0.02em", margin: "22px 0 0", color: TUNI_COLORS.cream }}><span style={{ color: TUNI_COLORS["coral-light"] }}>So what's actually working?</span></h2>
+          <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 4.4vw, 50px)", lineHeight: 1.04, letterSpacing: "-0.02em", margin: "22px 0 0", color: TUNI_COLORS.cream }}><span style={{ color: TUNI_COLORS["coral-light"] }}>Trying to figure out why you feel off.<br />Trying to figure out why your body isn't changing despite everything you're doing.</span></h2>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "flex-start", gap: "14px", margin: "30px 0 0", maxWidth: "920px" }}>
             {["Protein", "Intermittent fasting", "Strength training", "Less wine", "More sleep", "Hormones", "Eating better", "More water", "Watch the carbs", "Stop the sugar"].map((text) => (
               <span key={text} style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", background: "rgba(255,247,241,0.1)", border: "1px solid rgba(255,247,241,0.2)", color: TUNI_COLORS.cream, fontSize: "17px", fontWeight: 700, padding: "13px 22px", borderRadius: "999px", textAlign: "center", whiteSpace: "nowrap" }}>
@@ -417,13 +417,13 @@ const TuniLandingPage = () => {
         <div className="bff-grid-2col" style={{ maxWidth: "1360px", margin: "0 auto", display: "grid", gridTemplateColumns: "1.1fr 0.9fr", gap: "60px", alignItems: "center" }}>
           <div>
             <span style={{ display: "inline-flex", alignItems: "center", background: "#FFF1EB", color: TUNI_COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>See how Tuni works</span>
-            <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(28px, 3.8vw, 42px)", lineHeight: 1.1, letterSpacing: "-0.02em", margin: "22px 0 0" }}><span style={{ color: TUNI_COLORS.pink }}>Tuni gives you personalised feedback.</span> Not another plan.</h2>
+            <h2 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(28px, 3.8vw, 42px)", lineHeight: 1.1, letterSpacing: "-0.02em", margin: "22px 0 0" }}>Most apps give you a plan. <span style={{ color: TUNI_COLORS.pink }}>Tuni gives you feedback.</span></h2>
             <p style={{ fontSize: "17px", lineHeight: 1.6, color: TUNI_COLORS["body-text"], maxWidth: "720px", margin: "20px 0 0" }}>Log what you eat, get feedback along the way and track changes over time.</p>
             <div style={{ display: "flex", flexDirection: "column", gap: "24px", margin: "22px 0 28px", paddingTop: "28px", borderTop: "1px solid rgba(42,33,28,0.1)" }}>
               {[
-                { num: "01", line1: "Tell", line2: "Tuni your day, your way.", details: ["Talk, type, or snap your meals, snacks, and drinks. Tuni uses what you share to give you personalised feedback."], tag: "No calorie counting.", color: TUNI_COLORS.coral },
-                { num: "02", line1: "Ask", line2: "your AI coach, informed by your data.", details: ["Wondering what to order? Curious about a food choice? Ask Tuni a question or snap a menu or food label for guidance based on the information you've shared and your goals."], tag: "Help with everyday food choices.", color: TUNI_COLORS.pink },
-                { num: "03", line1: "Scan", line2: "to understand your body composition.", details: ["Upload your body composition report and Tuni reviews your results alongside your eating habits, helping you spot patterns and understand your progress."], tag: "Your weight is just one number. Get the bigger picture.", color: TUNI_COLORS.amber },
+                { num: "01", line1: "Tell", line2: "Tuni your day, your way.", details: ["Share what you eat, drink and how you move. Talk, type or snap a photo of your food."], tag: "No calorie counting.", color: TUNI_COLORS.coral },
+                { num: "02", line1: "Ask", line2: "for help with everyday food choices.", details: ["Ask for recipes, meal suggestions or guidance. Snap a menu or food label."], tag: undefined, color: TUNI_COLORS.pink },
+                { num: "03", line1: "Scan", line2: "to see beyond your weight.", details: ["Add body composition reports to track estimated changes in body fat and muscle over time."], tag: "Your weight is just one number. Get the bigger picture.", color: TUNI_COLORS.amber },
               ].map((item, i) => (
                 <div key={item.line1}>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "10px" }}>
@@ -434,7 +434,9 @@ const TuniLandingPage = () => {
                   {item.details.map((d, di) => (
                     <p key={di} style={{ fontSize: "15.5px", lineHeight: 1.5, color: TUNI_COLORS["body-text"], maxWidth: "460px", margin: "10px 0 0" }}>{d}</p>
                   ))}
-                  <span style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: `${item.color}15`, color: item.color, fontSize: "13.5px", fontWeight: 700, padding: "7px 14px", borderRadius: "999px", marginTop: "12px" }}>✓ {item.tag}</span>
+                  {item.tag && (
+                    <span style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: `${item.color}15`, color: item.color, fontSize: "13.5px", fontWeight: 700, padding: "7px 14px", borderRadius: "999px", marginTop: "12px" }}>✓ {item.tag}</span>
+                  )}
                 </div>
               ))}
             </div>
@@ -632,13 +634,13 @@ const TuniLandingPage = () => {
                   <span style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 900, fontSize: "34px", color: TUNI_COLORS.ink }}>$8.99</span>
                   <span style={{ fontSize: "14px", fontWeight: 700, color: TUNI_COLORS["muted-gray"] }}>CAD/month + GST</span>
                 </div>
-                <div className="bff-hide-mobile" style={{ fontFamily: "'Caveat', cursive", fontWeight: 600, fontSize: "19px", color: TUNI_COLORS.pink, marginTop: "6px" }}>Your personal AI body coach for midlife.</div>
-                <p className="bff-hide-mobile" style={{ fontSize: "14.5px", lineHeight: 1.55, color: TUNI_COLORS["body-text"], marginTop: "10px" }}>Get personalized feedback on your meals, discover patterns in your everyday habits and understand what's working for your body.</p>
+                <div className="bff-hide-mobile" style={{ fontFamily: "'Caveat', cursive", fontWeight: 600, fontSize: "19px", color: TUNI_COLORS.pink, marginTop: "6px" }}>Your personal AI body coach.</div>
+                <p className="bff-hide-mobile" style={{ fontSize: "14.5px", lineHeight: 1.55, color: TUNI_COLORS["body-text"], marginTop: "10px" }}>Get personalised feedback on your meals, movement and everyday habits to better understand your changing body.</p>
 
                 <div className="bff-pricing-includes" style={{ marginTop: "20px", paddingTop: "18px", borderTop: "1px solid rgba(42,33,28,0.08)" }}>
                   <div style={{ fontSize: "13px", fontWeight: 700, color: TUNI_COLORS.ink }}>Your membership includes:</div>
                   <div style={{ display: "flex", flexDirection: "column", gap: "9px", marginTop: "12px" }}>
-                    {["Personalized meal feedback by photo, voice or text", "AI coaching whenever you need it", "Habit and body-composition tracking", "A free live demo with Deb, if you'd like one"].map((line) => (
+                    {["Personalised meal and nutrition feedback", "Food, water and movement logging", "Recipes and meal suggestions", "Everyday food guidance", "Body composition tracking and insights", "An optional free session with Deb"].map((line) => (
                       <div key={line} style={{ display: "flex", gap: "9px", alignItems: "flex-start" }}>
                         <IconCheck size={16} />
                         <span style={{ fontSize: "14px", lineHeight: 1.4, color: TUNI_COLORS["body-text"] }}>{line}</span>
@@ -707,7 +709,7 @@ const TuniLandingPage = () => {
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             {[
-              { q: "What is Tuni?", a: "Tuni is an AI body coach for women in midlife. Talk, type or snap what you eat, and Tuni gives you feedback based on what you share. I'm Deb, the founder, and I lead the live demo." },
+              { q: "What is Tuni?", a: "Tuni is your personal AI body coach, designed for women in midlife. Get personalised feedback on your food choices, movement and everyday habits to better understand your changing body." },
               { q: "How does the Tuni subscription work?", a: "Tuni is a monthly subscription. It includes the app and an optional live demo with me. You can cancel anytime." },
               {
                 q: "Do I need a body composition scale to use Tuni?",
