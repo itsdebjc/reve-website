@@ -107,13 +107,15 @@ const TuniScalesPage = () => {
 
       <main style={{ maxWidth: "760px", margin: "0 auto", padding: "24px 20px 64px", display: "flex", flexDirection: "column", gap: "24px" }}>
         <section style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-          <h1 style={{ margin: 0, fontSize: "15px", fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>A scale is optional</h1>
-          <p style={{ margin: 0, fontSize: "22px", lineHeight: 1.5, fontWeight: 500 }}><strong>Tuni works without one.</strong> If you add a body composition scale, you see more than your weight. It estimates body fat, muscle and more.</p>
+          <h1 style={{ margin: 0, fontSize: "15px", fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>Choosing a body composition scale</h1>
+          <p style={{ margin: 0, fontSize: "22px", lineHeight: 1.5, fontWeight: 500 }}>Your weight is just one number. Your body composition tells a bigger story.</p>
         </section>
 
-        <p style={{ margin: 0, fontSize: "17px", lineHeight: 1.6, color: COLORS.inkHover }}>If you'd like one, here's my honest take: the MorphoScan gives you a lot more to work with, so that's what I'd start with if the price works for you. The Elis 2X below is still a solid choice if you'd rather start simpler.</p>
+        <p style={{ margin: 0, fontSize: "17px", lineHeight: 1.6, color: COLORS.inkHover }}>A scale is optional, but I highly recommend one. Tuni reviews your body composition reports alongside your eating habits to help you understand what's changing over time.</p>
 
-        <p style={{ margin: 0, fontSize: "14px", fontWeight: 700, lineHeight: 1.5, color: COLORS.ink }}>Prices change often, so check RENPHO's site and Amazon to compare before you buy.</p>
+        <p style={{ margin: 0, fontSize: "17px", lineHeight: 1.6, color: COLORS.inkHover }}>Below are two scales I recommend. If your budget allows, I'd go with the MorphoScan. If you prefer to keep things simple, the Elis 2X is a great option.</p>
+
+        <p style={{ margin: 0, fontSize: "14px", fontWeight: 700, lineHeight: 1.5, color: COLORS.ink }}>Prices change often, so check RENPHO and Amazon before you buy.</p>
 
         {SCALES.map((s) => (
           <div key={s.name} style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
