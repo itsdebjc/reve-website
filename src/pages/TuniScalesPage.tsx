@@ -107,8 +107,8 @@ const TuniScalesPage = () => {
 
       <main style={{ maxWidth: "760px", margin: "0 auto", padding: "24px 20px 64px", display: "flex", flexDirection: "column", gap: "24px" }}>
         <section style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-          <h1 style={{ margin: 0, fontSize: "15px", fontWeight: 800, letterSpacing: "0.14em", textTransform: "uppercase" }}>Choosing a body composition scale</h1>
-          <p style={{ margin: 0, fontSize: "22px", lineHeight: 1.5, fontWeight: 500 }}>Your weight is just one number. Your body composition tells a bigger story.</p>
+          <h1 style={{ margin: 0, fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(32px, 5vw, 48px)", lineHeight: 1.08, letterSpacing: "-0.02em" }}>Choosing a body composition scale</h1>
+          <p style={{ margin: 0, fontSize: "20px", lineHeight: 1.5, fontWeight: 500, color: COLORS.inkHover }}>Your weight is just one number. Your body composition tells a bigger story.</p>
         </section>
 
         <p style={{ margin: 0, fontSize: "17px", lineHeight: 1.6, color: COLORS.inkHover }}>A scale is optional, but I highly recommend one. Tuni reviews your body composition reports alongside your eating habits to help you understand what's changing over time.</p>
