@@ -221,9 +221,9 @@ const TuniLandingPage = () => {
       <section style={{ background: `linear-gradient(180deg, ${TUNI_COLORS.cream} 0%, ${TUNI_COLORS["cream-alt"]} 100%)`, padding: "56px 26px 90px", overflowX: "hidden" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <span style={{ display: "inline-flex", alignItems: "center", gap: "7px", background: "#fff", border: `1px solid rgba(42, 33, 28, 0.08)`, color: TUNI_COLORS.coral, fontSize: "12px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", padding: "7px 14px", borderRadius: "999px" }}>Feedback for Women in Midlife</span>
-          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(38px, 6vw, 84px)", lineHeight: 0.98, letterSpacing: "-0.04em", margin: "20px 0 0", color: TUNI_COLORS.ink, maxWidth: "1100px" }}>
-            You're doing all the right things.
-            <span style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontStyle: "italic", fontWeight: 800, color: TUNI_COLORS.pink, fontSize: "clamp(30px, 4.4vw, 56px)", display: "block", lineHeight: 1.1, marginTop: "10px" }}>So why isn't it working?</span>
+          <h1 style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontWeight: 800, fontSize: "clamp(34px, 5.2vw, 72px)", lineHeight: 1.04, letterSpacing: "-0.04em", margin: "20px 0 0", color: TUNI_COLORS.ink, maxWidth: "1100px" }}>
+            You're eating well. You're exercising.
+            <span style={{ fontFamily: "'Bricolage Grotesque', sans-serif", fontStyle: "italic", fontWeight: 800, color: TUNI_COLORS.pink, fontSize: "clamp(28px, 4vw, 52px)", display: "block", lineHeight: 1.1, marginTop: "10px" }}>So why isn't your body changing?</span>
           </h1>
           <p style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontStyle: "italic", fontWeight: 500, fontSize: "clamp(17px, 1.9vw, 20px)", color: TUNI_COLORS["body-text"], margin: "22px 0 0", maxWidth: "480px" }}>Let's find out why.</p>
 
@@ -239,7 +239,7 @@ const TuniLandingPage = () => {
             </div>
 
             <div>
-              <p style={{ fontSize: "clamp(20px, 2.1vw, 26px)", lineHeight: 1.6, color: TUNI_COLORS["body-text"], maxWidth: "640px", margin: 0 }}>Meet Tuni, your personal AI body coach. Share what you eat and how you move. Get personalised feedback, discover things about your habits you never noticed before and get to know your body again.</p>
+              <p style={{ fontSize: "clamp(20px, 2.1vw, 26px)", lineHeight: 1.6, color: TUNI_COLORS["body-text"], maxWidth: "640px", margin: 0 }}>Meet Tuni. Share what you eat and how you move. Get personalised feedback, discover patterns in your everyday habits and get to know your body again.</p>
 
               <div className="bff-hero-stats" style={{ display: "flex", alignItems: "center", gap: "26px", marginTop: "28px", paddingTop: "28px", borderTop: "1px solid rgba(42,33,28,0.1)" }}>
                 <div>
