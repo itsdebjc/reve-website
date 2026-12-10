@@ -8,7 +8,7 @@ import { TUNI_COLORS, TUNI_FONT_IMPORT, TUNI_CHROME_CSS, useBookDemo } from "@/c
 const FAQ_ITEMS: { q: string; a: React.ReactNode }[] = [
   { q: "What is Tuni?", a: "Tuni is an AI body coach for women in midlife. Talk, type or snap what you eat, and Tuni gives you feedback based on what you share. I'm Deb, the founder, and I lead the live demo." },
   { q: "How does the Tuni subscription work?", a: "Tuni is a monthly subscription. It includes the app and an optional live demo with me. You can cancel anytime." },
-  { q: "When do I get access to Tuni?", a: "I welcome women in small groups. After you join the waitlist, I'll email you with the next steps. As soon as your account is ready, you can start using Tuni and add it to your phone's Home Screen." },
+  { q: "When do I get access to Tuni?", a: "As soon as you sign up, you get access to download Tuni. If you've joined a live demo, we'll also set it up together and walk through it in real time." },
   { q: "Do I have to attend the demo?", a: "No. You can start using Tuni as soon as your account is ready. The demo is included if you'd like me to show you how Tuni works, share why I built it and help you get started." },
   {
     q: "Do I need a body composition scale to use Tuni?",
