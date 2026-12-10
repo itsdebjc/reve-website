@@ -239,7 +239,7 @@ const TuniLandingPage = () => {
             </div>
 
             <div>
-              <p style={{ fontSize: "clamp(20px, 2.1vw, 26px)", lineHeight: 1.6, color: TUNI_COLORS["body-text"], maxWidth: "640px", margin: 0 }}>Meet Tuni, your personal AI body coach. Snap a photo, talk or type. Get personalised food guidance, discover things about your eating habits you never noticed before and get to know your body again.</p>
+              <p style={{ fontSize: "clamp(20px, 2.1vw, 26px)", lineHeight: 1.6, color: TUNI_COLORS["body-text"], maxWidth: "640px", margin: 0 }}>Meet Tuni, your personal AI body coach. Tell her what you eat and how you move. Get personalised feedback, discover things about your habits you never noticed before and get to know your body again.</p>
 
               <div className="bff-hero-stats" style={{ display: "flex", alignItems: "center", gap: "26px", marginTop: "28px", paddingTop: "28px", borderTop: "1px solid rgba(42,33,28,0.1)" }}>
                 <div>
